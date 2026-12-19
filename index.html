@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>List DOM</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="box">
+      <div class="top">
+        <h2>Shopping List</h2>
+        <span id="count">0 items</span>
+      </div>
+
+      <div class="add-area">
+        <input id="taskInput" type="text" placeholder="Type an item..." />
+        <button id="addBtn" type="button">Add</button>
+      </div>
+
+      <input id="searchInput" type="text" placeholder="Filter items..." />
+
+      <ul id="list"></ul>
+      <p id="msg"></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
